@@ -4,7 +4,7 @@ Coming into this class, I already had some experience with HTML and CSS. I’ve 
 
 
 ## Week 02 Learning Log
-[https://livesession.io/blog/7-psychological-principles-for-better-ux]
+[7 Psychological Principles for Better UX](https://livesession.io/blog/7-psychological-principles-for-better-ux)
 
 When it comes to user experience, I’ve often paid attention to the visual details, the appearance of buttons, the placement of elements, but what interests me more is the logic and thought process behind user behavior. I want to understand what the user is thinking, why they act in a certain way, and how they interact with a product.
 
