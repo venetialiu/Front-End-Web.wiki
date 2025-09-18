@@ -1,0 +1,4 @@
+Coming into this class, I already had some experience with HTML and CSS. I’ve used them before to build small projects and experiment with basic styling. Even so, the first week of class was valuable because it gave me the chance to revisit fundamentals I hadn’t thought about in a while. Sometimes the concepts I thought I fully knew felt fuzzy, and going through them again helped solidify my memory and confidence. Working through resources like the Mozilla HTML/CSS guides reminded me of key details I tend to overlook, like the semantic importance of tags (
+
+, , ) instead of relying too heavily on
+s. The CSS refresh was also useful because I was reminded of how cascading rules and specificity actually work in practice, and how small changes in selector priority can alter the whole layout. This reminds me that even the introductory material can sharpen skills I already have, and I'm looking forward to get creative and work on website that demonstrates my creativity!
