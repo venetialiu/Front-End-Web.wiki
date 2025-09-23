@@ -1,4 +1,4 @@
-[Craigslist Mockup](https://editor.p5js.org/venetialiu/sketches/h7HufPwDY)
+My [Craigslist Mockup](https://editor.p5js.org/venetialiu/sketches/h7HufPwDY).
 
 This week’s assignment was to implement the Craigslist redesign mockup with HTML and CSS. Even though I have some prior web development and design experience, I usually find accurate UI implementation the hardest part. This exercise really helped me get more comfortable with layout and styling details.
 
