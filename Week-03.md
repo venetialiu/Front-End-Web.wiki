@@ -5,6 +5,7 @@ This week’s assignment was to implement the Craigslist redesign mockup with HT
 I learned a lot from reviewing the CSS box model, using flex boxes effectively, and experimenting with alignment and positioning in the nav bar. The two resources that helped me most were:
 - [CSS Positioning 101](https://alistapart.com/article/css-positioning-101/)
 - [Internetting is Hard – Advanced Positioning](https://internetingishard.netlify.app/html-and-css/advanced-positioning/).
+
 They made concepts like relative vs. absolute positioning much clearer and easier to apply in practice.
 
 Overall, this week gave me more confidence in translating a design into code and reinforced how fundamental CSS is for precise, intentional UI work!
