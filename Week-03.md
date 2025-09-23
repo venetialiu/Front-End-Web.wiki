@@ -8,4 +8,4 @@ I learned a lot from reviewing the CSS box model, using flex boxes effectively, 
 
 They made concepts like relative vs. absolute positioning much clearer and easier to apply in practice.
 
-Overall, this week gave me more confidence in translating a design into code and reinforced how fundamental CSS is for precise, intentional UI work!
+Overall, this week gave me more confidence in translating a design into code and reinforced how fundamental CSS is for precise, intentional UI work, and I really appreciate having this time to learn and practice more hands-on frontend implementation!
