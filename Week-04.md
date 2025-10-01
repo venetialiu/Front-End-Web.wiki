@@ -4,4 +4,4 @@ We also covered media queries and responsive design. I learned how to adjust CSS
 
 Overall, I really enjoyed this week’s focus because it pushed me to pay more attention to the UI side of development, which I usually neglect. Flexbox and media queries give me tools to build websites that not only work but also feel polished across different devices. My next step is to practice more advanced Flexbox patterns and experiment with CSS Grids. I also want to test my Craigslist project on different devices and explore combining Flexbox and Grid for more complex layouts.
 
-Here is a link to my midterm project presentation: [linke](https://docs.google.com/presentation/d/1o1_kLExCKamCCh8FVc4CoSZ44TQZwBvffpmL_8-7JZM/edit?slide=id.p#slide=id.p)
+Here is a link to my midterm project presentation: [link](https://docs.google.com/presentation/d/1o1_kLExCKamCCh8FVc4CoSZ44TQZwBvffpmL_8-7JZM/edit?slide=id.p#slide=id.p)
