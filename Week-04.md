@@ -1,0 +1,7 @@
+This week I learned about Flexbox, Media Queries, and GitHub. Flexbox was a highlight for me—Flexbox Froggy made it fun and interactive, and I finally understood how properties like justify-content and align-items control layout. Even though I’ve done front-end development before, I’ve mostly focused on logic rather than UI, so diving into layout and design was both new and exciting.
+
+We also covered media queries and responsive design. I learned how to adjust CSS for different screen sizes, especially with mobile-first principles like reducing clutter, avoiding hover effects, making buttons large enough to tap, and using accessible font sizes. Applying this to the Craigslist project showed me how much responsive design affects usability.
+
+Overall, I really enjoyed this week’s focus because it pushed me to pay more attention to the UI side of development, which I usually neglect. Flexbox and media queries give me tools to build websites that not only work but also feel polished across different devices. My next step is to practice more advanced Flexbox patterns and experiment with CSS Grids. I also want to test my Craigslist project on different devices and explore combining Flexbox and Grid for more complex layouts.
+
+Here is a link to my midterm project presentation: [linke](https://docs.google.com/presentation/d/1o1_kLExCKamCCh8FVc4CoSZ44TQZwBvffpmL_8-7JZM/edit?slide=id.p#slide=id.p)
