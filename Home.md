@@ -7,5 +7,5 @@ Learning Logs:
 * [Week 04](https://github.com/venetialiu/Front-End-Web/wiki/Week-04)
 * [Week 05](https://github.com/venetialiu/Front-End-Web/wiki/Week-05)
 * [Week 06](https://github.com/venetialiu/Front-End-Web/wiki/Week-06)
-* [Week 06](https://github.com/venetialiu/Front-End-Web/wiki/Week-07)
-* [Week 06](https://github.com/venetialiu/Front-End-Web/wiki/Week-08)
+* [Week 07](https://github.com/venetialiu/Front-End-Web/wiki/Week-07)
+* [Week 08](https://github.com/venetialiu/Front-End-Web/wiki/Week-08)
