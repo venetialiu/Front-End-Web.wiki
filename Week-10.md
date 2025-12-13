@@ -1,1 +1,3 @@
 [Link to Final Project Proposal: Poketune](https://docs.google.com/presentation/d/1OzhrjWVSQeZSdY6B6LoPTlITkvhbMZ6uEfm4qbHvssI/edit?slide=id.p#slide=id.p)
+
+For my final project I am building a full-stack web application called PokeTune. This is an app that authenticates users with Spotify, analyzes their listening genres, and maps those musical patterns to a Pokémon type and character using a custom matching algorithm with the Spotify and Poketune API.
