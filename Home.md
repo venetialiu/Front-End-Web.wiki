@@ -9,3 +9,6 @@ Learning Logs:
 * [Week 06](https://github.com/venetialiu/Front-End-Web/wiki/Week-06)
 * [Week 07](https://github.com/venetialiu/Front-End-Web/wiki/Week-07)
 * [Week 08](https://github.com/venetialiu/Front-End-Web/wiki/Week-08)
+* [Week 09](https://github.com/venetialiu/Front-End-Web/wiki/Week-09)
+* [Week 10](https://github.com/venetialiu/Front-End-Web/wiki/Week-10)
+* [Week 13](https://github.com/venetialiu/Front-End-Web/wiki/Week-13)
