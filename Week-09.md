@@ -1,1 +1,1 @@
-TBD
+[Link to Week 9 Excercises](https://github.com/venetialiu/few-week9-excercises)
